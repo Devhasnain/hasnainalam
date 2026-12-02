@@ -146,6 +146,7 @@ const BlogDetail = ({ post }: Props) => {
               "prose-a:text-white",
               "prose-code:text-gray-100",
               "prose-code:font-medium",
+              "max-w-full"
             )}
             dangerouslySetInnerHTML={{ __html: post?.content }}
           />
