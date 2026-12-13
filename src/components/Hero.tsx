@@ -67,7 +67,7 @@ export default function Hero() {
                 className="object-cover object-top scale-100 group-hover:scale-[1.03] transition-transform duration-500 relative z-0"
                 fill
                 sizes="(max-width: 640px) 288px, 384px"
-                priority
+                fetchPriority="high"
               />
             </div>
           </div>
