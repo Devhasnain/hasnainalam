@@ -96,16 +96,16 @@ const BlogDetail = ({ post }: Props) => {
               </span> */}
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               {post?.title}
             </h1>
 
-            <p className="text-gray-400 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
+            <p className="text-gray-500 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
               {cleanExcerpt}
             </p>
           </header>
 
-          <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-gray-900 shadow-2xl bg-gray-950">
+          <div className="relative w-full aspect-video overflow-hidden bg-gray-100">
             <Image
               src={imageUrl}
               alt={
@@ -128,11 +128,11 @@ const BlogDetail = ({ post }: Props) => {
             className={clsx(
               "prose",
               "pt-6",
-              "text-gray-200",
+              "text-gray-500",
               "font-light",
               "leading-relaxed",
               "space-y-6",
-              "prose-headings:text-white",
+              "prose-headings:text-black",
               "prose-headings:font-bold",
               "prose-headings:tracking-tight",
               "prose-h2:text-2xl",
@@ -141,40 +141,15 @@ const BlogDetail = ({ post }: Props) => {
               "prose-p:text-sm",
               "sm:prose-p:text-base",
               "prose-p:leading-relaxed",
-              "prose-strong:text-white",
+              "prose-strong:text-black",
               "prose-strong:font-semibold",
-              "prose-a:text-white",
-              "prose-code:text-gray-100",
+              "prose-a:text-blue-500",
+              "prose-code:text-gray-500",
               "prose-code:font-medium",
               "max-w-full"
             )}
             dangerouslySetInnerHTML={{ __html: post?.content }}
           />
-
-          <footer className="mt-12 pt-8 border-t border-gray-900 flex items-center justify-between gap-4 flex-wrap">
-            <div className="flex items-center space-x-4">
-              <div className="w-12 h-12 rounded-full bg-linear-to-tr from-blue-500 to-cyan-400 p-px">
-                <div className="w-full h-full bg-[#080b13] rounded-full flex items-center justify-center text-xl font-bold">
-                  🎯
-                </div>
-              </div>
-              <Link href={'/about'}>
-                <h4 className="text-sm font-bold text-white">
-                  Written by Hasnain Alam
-                </h4>
-                <p className="text-xs text-gray-400">
-                  Full-Stack Mern & Next.js Developer
-                </p>
-              </Link>
-            </div>
-
-            <Link
-              href="/blog"
-              className="px-4 py-2 bg-gray-900/60 hover:bg-gray-800 border border-gray-800 text-xs font-bold text-gray-300 rounded-xl transition-all"
-            >
-              &larr; Back to Publications
-            </Link>
-          </footer>
         </article>
       </div>
     </>

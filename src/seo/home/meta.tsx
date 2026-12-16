@@ -30,7 +30,7 @@ const Meta = () => {
         />
         <meta
           property="og:description"
-          content="Explore modern web, mobile, and desktop applications built with MERN Stack, Next.js, React Native & Electron.js. Available for freelance & full-time roles."
+          content="Explore modern web, mobile, and desktop applications built with MERN Stack, Next.js, React Native & Electron.js. Available for freelance."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://hasnainalam.com/" />
@@ -38,7 +38,7 @@ const Meta = () => {
         <meta property="og:locale" content="en_US" />
         <meta
           property="og:image"
-          content="https://hasnainalam.com/Hasnain-alam-og-image.webp"
+          content="https://hasnainalam.com//Hasnain-alam.png"
         />
         <meta property="profile:first_name" content="Hasnain" />
         <meta property="profile:last_name" content="Alam" />

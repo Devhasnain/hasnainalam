@@ -82,12 +82,12 @@ const Services = () => {
         />
       </Head>
 
-      <div className="space-y-10 text-gray-300 font-light leading-relaxed sm:text-base max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
-        <section className="border-b border-gray-900 pb-8 mb-12 pt-28">
-          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4 text-center">
+      <div className="space-y-10 leading-relaxed sm:text-base max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <section className="border-b border-gray-100 pb-8 mb-12 pt-28">
+          <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 text-center">
             MERN Stack &amp; Next.js Development Services
           </h1>
-          <p className="text-center text-gray-400 max-w-2xl mx-auto text-sm sm:text-base">
+          <p className="text-center text-gray-500 max-w-2xl mx-auto text-sm sm:text-base">
             End-to-end development services across web, mobile, and desktop —
             built with MERN Stack, Next.js, React Native, and Electron.js for
             businesses worldwide.

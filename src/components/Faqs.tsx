@@ -10,19 +10,17 @@ const Faqs = () => {
       className="py-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto z-10 relative"
     >
       <div className="text-center mb-16">
-        <div className="flex items-center justify-center space-x-3">
-          <span className="text-blue-500 font-semibold tracking-widest text-xs uppercase">
-            FAQ's
-          </span>
-          <div className="w-8 h-px bg-blue-500" />
-        </div>
-        <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+        <span className="text-blue-500 font-semibold tracking-widest text-xs uppercase">
+          FAQ's
+        </span>
+        <h2 className="text-3xl sm:text-4xl font-extrabold">
           MERN Stack &amp; Next.js Developer FAQs
         </h2>
-        <p className="text-gray-300 text-base mt-4 font-light">
-          Common questions about <b>hiring a MERN Stack</b>, <b>Next.js</b>, <b>React Native</b>, and{" "}
-          <b>Electron.js developer</b> covering my process, tech stack, and approach
-          to building production-ready applications.
+        <p className="text-gray-500 text-base mt-4">
+          Common questions about <b>hiring a MERN Stack</b>, <b>Next.js</b>,{" "}
+          <b>React Native</b>, and <b>Electron.js developer</b> covering my
+          process, tech stack, and approach to building production-ready
+          applications.
         </p>
       </div>
 

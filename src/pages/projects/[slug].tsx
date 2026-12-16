@@ -74,15 +74,12 @@ const ProjectDetail = ({ project }: Props) => {
       </Head>
 
       <main className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto z-10 relative">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-125 h-125 bg-blue-500/5 rounded-full blur-[150px] pointer-events-none -z-10" />
-
         <article className="space-y-8">
           <header className="space-y-4">
             <div className="flex items-center gap-3 text-xs sm:text-sm">
-              <span className="px-3 py-1 rounded-md bg-blue-500/10 text-blue-400 font-bold tracking-wider uppercase border border-blue-500/20">
+              <span className="px-3 py-1 bg-blue-500/10 text-blue-400 font-bold tracking-wider uppercase border border-blue-500/20">
                 {project?.categories?.nodes[0]?.name || "Uncategorized"}
               </span>
-              <span className="text-gray-600 font-mono">/</span>
               <time className="text-gray-400" dateTime={project?.date}>
                 {new Date(project?.date).toLocaleDateString("en-US", {
                   year: "numeric",
@@ -92,11 +89,11 @@ const ProjectDetail = ({ project }: Props) => {
               </time>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               {project?.title}
             </h1>
 
-            <p className="text-gray-400 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
+            <p className="text-gray-500 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
               {cleanExcerpt}
             </p>
 
@@ -106,7 +103,7 @@ const ProjectDetail = ({ project }: Props) => {
                 {tags.map((tag) => (
                   <span
                     key={tag}
-                    className="px-3 py-1 text-xs font-semibold rounded-md bg-gray-900/60 border border-gray-800 text-cyan-400"
+                    className="px-3 py-1 text-xs font-semibold bg-gray-100 border border-gray-100 text-gray-500"
                   >
                     {tag}
                   </span>
@@ -122,7 +119,7 @@ const ProjectDetail = ({ project }: Props) => {
                   target="_blank"
                   rel="nofollow noopener"
                   title="Demo url"
-                  className="px-5 py-2.5 bg-linear-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white text-sm font-bold rounded-xl shadow-[0_4px_25px_rgba(59,130,246,0.35)] transition-all"
+                  className="px-5 py-2.5 bg-blue-500 hover:bg-blue-600 text-white text-sm font-bold transition-all"
                 >
                   Live Demo
                 </Link>
@@ -132,7 +129,7 @@ const ProjectDetail = ({ project }: Props) => {
                   href={githubUrl}
                   target="_blank"
                   rel="nofollow noopener"
-                  className="px-5 py-2.5 bg-gray-900/60 hover:bg-gray-800 border border-gray-800 text-sm font-bold text-gray-300 rounded-xl transition-all"
+                  className="px-5 py-2.5 bg-blue-500 hover:bg-blue-600 text-white text-sm font-bold transition-all"
                 >
                   View Code
                 </Link>
@@ -140,7 +137,7 @@ const ProjectDetail = ({ project }: Props) => {
             </div>
           </header>
 
-          <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-gray-900 shadow-2xl bg-gray-950">
+          <div className="relative w-full aspect-video overflow-hidden border border-gray-100 bg-gray-100">
             <Image
               src={imageUrl}
               alt={
@@ -156,23 +153,23 @@ const ProjectDetail = ({ project }: Props) => {
           </div>
 
           <div
-            className="prose prose-invert max-w-none pt-6 text-gray-300 font-light leading-relaxed space-y-6 
-              prose-headings:text-white prose-headings:font-bold prose-headings:tracking-tight
-              prose-h2:text-2xl prose-h2:pt-4 prose-h3:text-xl prose-h3:text-blue-400
+            className="prose prose-invert max-w-none pt-6 text-gray-500 font-light leading-relaxed space-y-6 
+              prose-headings:text-gray-600 prose-headings:font-bold prose-headings:tracking-tight
+              prose-h2:text-2xl prose-h2:pt-4 prose-h3:text-xl prose-h3:text-gray-600
               prose-p:text-sm sm:prose-p:text-base prose-p:leading-relaxed
-              prose-strong:text-white prose-strong:font-semibold"
+              prose-strong:text-gray-600 prose-strong:font-semibold"
             dangerouslySetInnerHTML={{ __html: project?.content }}
           />
 
-          <footer className="mt-12 pt-8 border-t border-gray-900 flex items-center justify-between gap-4 flex-wrap">
+          <footer className="mt-12 pt-8 border-t border-gray-100 flex items-center justify-between gap-4 flex-wrap">
             <div className="flex items-center space-x-4">
               <div className="w-12 h-12 rounded-full bg-linear-to-tr from-blue-500 to-cyan-400 p-px">
-                <div className="w-full h-full bg-[#080b13] rounded-full flex items-center justify-center text-xl font-bold">
+                <div className="w-full h-full bg-gray-100 rounded-full flex items-center justify-center text-xl font-bold">
                   🎯
                 </div>
               </div>
               <div>
-                <h4 className="text-sm font-bold text-white">
+                <h4 className="text-sm font-bold text-gray-500">
                   Built by Hasnain Alam
                 </h4>
                 <p className="text-xs text-gray-500">
@@ -183,7 +180,7 @@ const ProjectDetail = ({ project }: Props) => {
 
             <Link
               href="/projects"
-              className="px-4 py-2 bg-gray-900/60 hover:bg-gray-800 border border-gray-800 text-xs font-bold text-gray-300 rounded-xl transition-all"
+              className="px-4 py-2 bg-blue-500 hover:bg-blue-600 text-xs font-bold text-white transition-all"
             >
               &larr; Back to Projects
             </Link>

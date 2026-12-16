@@ -7,7 +7,7 @@ const title = "Privacy Policy | Hasnain Alam";
 const description =
   "Privacy Policy for hasnainalam.com, covering how data is collected and handled across the website, contact forms, and any linked web, mobile, or desktop applications.";
 const lastUpdated = "August 20, 2026"; // update this date whenever the policy actually changes
-const contactEmail = "hasnainalam1166@gmail.com"; // keep in sync with the Contact page
+const contactEmail = "mail@hasnainalam.com"; // keep in sync with the Contact page
 
 const schema = {
   "@context": "https://schema.org",
@@ -64,10 +64,9 @@ export default function PrivacyPolicy() {
         />
       </Head>
 
-      <div className="space-y-10 text-gray-300 font-light leading-relaxed sm:text-base max-w-7xl mx-auto px-4 sm:px-6 lg:px-8  pb-20">
-
-      <section className="border-b border-gray-900 pb-8 mb-12 pt-28">
-        <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-4 text-center">
+      <div className="space-y-10 text-gray-500 font-light leading-relaxed sm:text-base max-w-7xl mx-auto px-4 sm:px-6 lg:px-8  pb-20">
+      <section className="border-b border-gray-100 pb-8 mb-12 pt-28">
+        <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight mb-4 text-center">
           Privacy Policy
         </h1>
         <p className="text-center text-gray-500 text-sm">
@@ -77,14 +76,14 @@ export default function PrivacyPolicy() {
 
         {/* Section 1 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">01.</span> What This Policy Covers
           </h2>
           <p>
             This Privacy Policy explains how data is collected and used on
             hasnainalam.com and any linked projects, including:
           </p>
-          <ul className="list-disc pl-6 space-y-2 text-gray-400 text-sm">
+          <ul className="list-disc pl-6 space-y-2 text-gray-500 text-sm">
             <li>
               <strong>This website:</strong> hasnainalam.com, including the
               contact form and any pages built with Next.js.
@@ -104,14 +103,14 @@ export default function PrivacyPolicy() {
 
         {/* Section 2 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">02.</span> What Information Is Collected
           </h2>
           <p>
             Data collection on this site is limited to what's genuinely
             needed for it to function:
           </p>
-          <div className="bg-gray-950/40 p-5 rounded-2xl border border-gray-900 space-y-3 text-sm text-gray-400">
+          <div className="bg-gray-100 p-5 border border-gray-100 space-y-3 text-sm text-gray-500">
             <p>
               <strong>A. Information you provide directly:</strong> When you
               use the contact form, the name, email address, and message you
@@ -134,7 +133,7 @@ export default function PrivacyPolicy() {
 
         {/* Section 3 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">03.</span> How Data Is Stored & Secured
           </h2>
           <p>
@@ -153,7 +152,7 @@ export default function PrivacyPolicy() {
 
         {/* Section 4 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">04.</span> Cookies & Analytics
           </h2>
           <p>
@@ -169,7 +168,7 @@ export default function PrivacyPolicy() {
 
         {/* Section 5 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">05.</span> Third-Party Services
           </h2>
           <p>
@@ -183,7 +182,7 @@ export default function PrivacyPolicy() {
 
         {/* Section 6 */}
         <section className="space-y-4">
-          <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+          <h2 className="text-xl sm:text-2xl font-bold tracking-tight flex items-center gap-3">
             <span className="text-blue-500 text-lg">06.</span> Contact
           </h2>
           <p>

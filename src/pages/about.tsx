@@ -80,7 +80,7 @@ export default function AboutPage() {
         <meta name="twitter:description" content={description} />
         <meta name="twitter:image" content={imageUrl} />
 
-        <link rel="icon" href="/favicon.icon" />
+        <link rel="icon" href="/favicon.ico" />
 
         <script
           type="application/ld+json"
@@ -89,25 +89,19 @@ export default function AboutPage() {
       </Head>
 
       <div className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10 relative">
-        <div className="absolute top-10 left-10 w-96 h-96 bg-blue-500/5 rounded-full blur-[120px] pointer-events-none -z-10" />
-        <div className="absolute bottom-10 right-10 w-96 h-96 bg-cyan-500/5 rounded-full blur-[120px] pointer-events-none -z-10" />
-
         {/* HERO */}
-        <header className="border-b border-gray-900 pb-12 mb-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <header className="border-b border-gray-100 pb-12 mb-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8 space-y-4">
-            <div className="inline-flex items-center space-x-2 bg-blue-500/10 border border-blue-500/20 rounded-md px-3 py-1">
+            <div className="inline-flex items-center space-x-2 bg-blue-500/10 border border-blue-500/20 px-3 py-1">
               <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
-              <span className="text-xs font-mono font-bold text-blue-400 uppercase tracking-widest">
+              <span className="text-xs font-mono font-bold text-gray-600 uppercase tracking-widest">
                 Developer Profile
               </span>
             </div>
-            <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-none">
-              About{" "}
-              <span className="text-transparent bg-clip-text bg-linear-to-r from-blue-400 via-cyan-300 to-white">
-                Hasnain Alam
-              </span>
+            <h1 className="text-4xl sm:text-6xl font-extrabold">
+              About Hasnain Alam
             </h1>
-            <p className="text-gray-400 text-lg sm:text-xl font-light leading-relaxed max-w-2xl">
+            <p className="text-gray-500 leading-relaxed max-w-2xl">
               A Full-Stack MERN &amp; Next.js Developer building
               high-performance web applications, React Native mobile apps, and
               Electron.js desktop software for businesses worldwide.
@@ -116,7 +110,7 @@ export default function AboutPage() {
             {/* Quick stats row - adds scannable content + SEO-friendly keywords */}
             <div className="grid grid-cols-3 gap-3 pt-4 max-w-md">
               <div className="text-center">
-                <div className="text-xl sm:text-2xl font-extrabold text-white">
+                <div className="text-xl sm:text-2xl font-extrabold text-gray-600">
                   3+
                 </div>
                 <div className="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wide">
@@ -124,7 +118,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-xl sm:text-2xl font-extrabold text-white">
+                <div className="text-xl sm:text-2xl font-extrabold text-gray-600">
                   MERN
                 </div>
                 <div className="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wide">
@@ -132,7 +126,7 @@ export default function AboutPage() {
                 </div>
               </div>
               <div className="text-center">
-                <div className="text-xl sm:text-2xl font-extrabold text-white">
+                <div className="text-xl sm:text-2xl font-extrabold text-gray-600">
                   TS
                 </div>
                 <div className="text-[10px] sm:text-xs text-gray-500 uppercase tracking-wide">
@@ -143,7 +137,7 @@ export default function AboutPage() {
           </div>
 
           <div className="lg:col-span-4 flex justify-center lg:justify-end">
-            <figure className="relative w-80 h-80 rounded-2xl bg-gray-950 border border-gray-900 p-2 overflow-hidden shadow-2xl group">
+            <figure className="relative w-80 h-80 bg-gray-100 border border-gray-100 p-2 overflow-hidden group">
               <div className="absolute inset-0 bg-linear-to-t from-blue-500/10 via-transparent to-transparent opacity-80 z-10" />
               <Image
                 src="/Hasnain-alam.png"
@@ -159,10 +153,10 @@ export default function AboutPage() {
         </header>
 
         {/* MAIN CONTENT GRID */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 text-gray-300 font-light leading-relaxed text-sm sm:text-base">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 text-gray-500 font-light leading-relaxed text-sm sm:text-base">
           <div className="lg:col-span-8 space-y-10">
             <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+              <h2 className="text-2xl font-bold text-gray-600 flex items-center gap-3">
                 <span className="text-blue-500 font-mono text-xl">01.</span>{" "}
                 What I Do
               </h2>
@@ -183,7 +177,7 @@ export default function AboutPage() {
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+              <h2 className="text-2xl font-bold text-gray-600 flex items-center gap-3">
                 <span className="text-blue-500 font-mono text-xl">02.</span> My
                 Core Development Stack
               </h2>
@@ -193,8 +187,8 @@ export default function AboutPage() {
               </p>
 
               <div className="space-y-4 pt-2">
-                <div className="p-5 bg-gray-950/40 border border-gray-900 rounded-xl hover:border-blue-500/20 transition-colors">
-                  <h3 className="text-base font-bold text-white mb-1">
+                <div className="p-5 bg-gray-100 border border-gray-100 hover:border-gray-200 transition-colors">
+                  <h3 className="text-base font-bold mb-1">
                     MERN Stack &amp; Next.js Web Development
                   </h3>
                   <p className="text-sm text-gray-400">
@@ -207,7 +201,7 @@ export default function AboutPage() {
                   <Link
                     href={`/services/mern-stack-development`}
                     aria-label={`Read more about Mern Stack Next.js Web Development service`}
-                    className="text-xs font-bold text-blue-400 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
+                    className="text-xs font-medium text-blue-500 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
                   >
                     <span>Read more</span>
                     <span className="inline-block group-hover/btn:translate-x-1 transition-transform duration-200">
@@ -216,8 +210,8 @@ export default function AboutPage() {
                   </Link>
                 </div>
 
-                <div className="p-5 bg-gray-950/40 border border-gray-900 rounded-xl hover:border-cyan-500/20 transition-colors">
-                  <h3 className="text-base font-bold text-white mb-1">
+                <div className="p-5 bg-gray-100 border border-gray-100 hover:border-gray-200 transition-colors">
+                  <h3 className="text-base font-bold mb-1">
                     React Native Mobile App Development
                   </h3>
                   <p className="text-sm text-gray-400">
@@ -229,7 +223,7 @@ export default function AboutPage() {
                   <Link
                     href={`/services/react-native-development`}
                     aria-label={`Read more about React native App Development service`}
-                    className="text-xs font-bold text-blue-400 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
+                    className="text-xs font-semibold text-blue-400 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
                   >
                     <span>Read more</span>
                     <span className="inline-block group-hover/btn:translate-x-1 transition-transform duration-200">
@@ -238,11 +232,11 @@ export default function AboutPage() {
                   </Link>
                 </div>
 
-                <div className="p-5 bg-gray-950/40 border border-gray-900 rounded-xl hover:border-purple-500/20 transition-colors">
-                  <h3 className="text-base font-bold text-white mb-1">
+                <div className="p-5 bg-gray-100 border border-gray-100 hover:border-gray-200 transition-colors">
+                  <h3 className="text-base font-semibold mb-1">
                     Electron.js Desktop App Development
                   </h3>
-                  <p className="text-sm text-gray-400">
+                  <p className="text-sm text-gray-500">
                     As an Electron.js developer, I build secure, cross-platform
                     desktop applications for Windows, macOS, and Linux, with
                     strict security practices like context isolation and
@@ -251,7 +245,7 @@ export default function AboutPage() {
                   <Link
                     href={`/services/electron-desktop-development`}
                     aria-label={`Read more about Electron Desktop Development service`}
-                    className="text-xs font-bold text-blue-400 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
+                    className="text-xs font-semibold text-blue-500 hover:text-blue-300 transition-colors flex items-center space-x-1 group/btn mt-5"
                   >
                     <span>Read more</span>
                     <span className="inline-block group-hover/btn:translate-x-1 transition-transform duration-200">
@@ -263,7 +257,7 @@ export default function AboutPage() {
             </section>
 
             <section className="space-y-4">
-              <h2 className="text-2xl font-bold text-white tracking-tight flex items-center gap-3">
+              <h2 className="text-2xl font-bold text-gray-600 tracking-tight flex items-center gap-3">
                 <span className="text-blue-500 font-mono text-xl">03.</span> How
                 I Build
               </h2>
@@ -281,63 +275,63 @@ export default function AboutPage() {
 
           {/* SIDEBAR */}
           <div className="lg:col-span-4 space-y-8">
-            <div className="p-6 bg-gray-950/60 border border-gray-900 rounded-2xl space-y-4">
-              <h3 className="text-sm font-bold text-white uppercase tracking-widest border-b border-gray-900 pb-2">
+            <div className="p-6 bg-gray-100 border border-gray-200 space-y-4">
+              <h3 className="text-sm font-bold text-gray-500 uppercase tracking-widest border-b border-gray-200 pb-2">
                 Tech Stack Summary
               </h3>
 
               <div className="space-y-3 font-mono text-xs">
                 <div>
                   <span className="text-gray-500 block">Name:</span>
-                  <span className="text-gray-200 font-semibold">
+                  <span className="text-gray-600 font-semibold">
                     Hasnain Alam
                   </span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Role:</span>
-                  <span className="text-blue-400 font-semibold">
+                  <span className="text-blue-600 font-semibold">
                     Full-Stack MERN &amp; Next.js Developer
                   </span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Web Stack:</span>
-                  <span className="text-gray-200">
+                  <span className="text-gray-600">
                     Next.js / TypeScript / Node.js
                   </span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Databases:</span>
-                  <span className="text-gray-200">MongoDB / PostgreSQL</span>
+                  <span className="text-gray-600">MongoDB / PostgreSQL</span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Mobile:</span>
-                  <span className="text-cyan-400">React Native Developer</span>
+                  <span className="text-cyan-600">React Native Developer</span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Desktop:</span>
-                  <span className="text-purple-400">Electron.js Developer</span>
+                  <span className="text-purple-600">Electron.js Developer</span>
                 </div>
                 <div>
                   <span className="text-gray-500 block">Availability:</span>
-                  <span className="text-gray-200">
+                  <span className="text-gray-600">
                     Freelance &amp; Full-Time, Worldwide
                   </span>
                 </div>
               </div>
             </div>
 
-            <div className="p-6 bg-linear-to-br from-blue-950/20 to-transparent border border-blue-950 rounded-2xl space-y-4 text-center">
-              <h3 className="text-base font-bold text-white">
+            <div className="p-6 bg-gray-100 to-transparent border border-gray-100 space-y-4 text-center">
+              <h3 className="text-base font-bold text-gray-600">
                 Need a MERN or Next.js Developer?
               </h3>
-              <p className="text-xs text-gray-400 leading-relaxed">
+              <p className="text-xs text-gray-500 leading-relaxed">
                 Whether you need a SaaS web platform, a React Native mobile app,
                 or an Electron.js desktop app, let&apos;s talk about your
                 project.
               </p>
               <Link
                 href="/contact"
-                className="block w-full py-3 bg-linear-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white font-bold rounded-xl text-xs uppercase tracking-wider shadow-md transition-all"
+                className="block w-full py-3 bg-blue-500 hover:to-blue-600 text-white font-bold text-xs uppercase tracking-wider shadow-md transition-all"
               >
                 Get In Touch
               </Link>

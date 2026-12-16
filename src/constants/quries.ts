@@ -37,11 +37,6 @@ export const queries = {
       title
       slug
       excerpt  
-      tags {
-        nodes {
-          name
-        }
-      }
       featuredImage {
         node {
           sourceUrl

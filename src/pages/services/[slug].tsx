@@ -111,11 +111,11 @@ const ServiceDetail = ({ service }: Props) => {
               </span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
               {service.title}
             </h1>
 
-            <p className="text-gray-400 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
+            <p className="text-gray-500 text-base sm:text-lg font-light leading-relaxed italic border-l-2 border-blue-500/40 pl-4">
               {service.shortDesc}
             </p>
           </header>
@@ -123,14 +123,14 @@ const ServiceDetail = ({ service }: Props) => {
           <div className="flex flex-row items-center gap-4 flex-wrap">
             <Link
               href="/contact"
-              className="px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white text-sm font-bold rounded-xl transition-all"
+              className="px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white text-sm font-bold transition-all"
             >
               Get a Quote &rarr;
             </Link>
 
             {service.externalLinks?.fiverr && (
               <Link
-                className="px-6 py-3 bg-green-700 hover:bg-green-800 text-white text-sm font-bold rounded-xl transition-all"
+                className="px-6 py-3 bg-green-700 hover:bg-green-800 text-white text-sm font-bold transition-all"
                 href={service.externalLinks.fiverr}
                 target="_blank"
                 title="Hire on Fiverr"
@@ -142,7 +142,7 @@ const ServiceDetail = ({ service }: Props) => {
             )}
           </div>
 
-          <div className="prose prose-invert max-w-none pt-2 text-gray-300 font-light leading-relaxed space-y-6">
+          <div className="prose prose-invert max-w-none pt-2 text-gray-500 font-light leading-relaxed space-y-6">
             <p className="text-sm sm:text-base leading-relaxed">
               {service.fullDesc}
             </p>
@@ -150,12 +150,12 @@ const ServiceDetail = ({ service }: Props) => {
 
           {/* Tech Stack */}
           <div id="tech-stack">
-            <h2 className="text-xl font-bold text-white mb-4">Tech Stack</h2>
+            <h2 className="text-xl font-bold mb-4">Tech Stack</h2>
             <div className="flex flex-wrap gap-2">
               {service.techStack?.map((tech: string, idx: number) => (
                 <span
                   key={idx}
-                  className="px-3 py-1.5 text-xs font-semibold bg-gray-900 border border-gray-800 text-blue-400 rounded-lg"
+                  className="px-3 py-1.5 text-xs font-semibold bg-gray-100 text-blue-500 rounded-lg"
                 >
                   {tech}
                 </span>
@@ -165,14 +165,14 @@ const ServiceDetail = ({ service }: Props) => {
 
           {/* Features */}
           <div id="features">
-            <h2 className="text-xl font-bold text-white mb-4">
+            <h2 className="text-xl font-bold mb-4">
               What&apos;s Included
             </h2>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {service.features?.map((feature: string, idx: number) => (
                 <li
                   key={idx}
-                  className="flex items-start gap-2 text-sm text-gray-300 bg-gray-950/40 border border-gray-900 rounded-xl p-4"
+                  className="flex items-start gap-2 text-sm text-gray-500 bg-gray-100 rounded-xl p-4"
                 >
                   <span className="text-blue-400 mt-0.5">✓</span>
                   <span>{feature}</span>
@@ -183,7 +183,7 @@ const ServiceDetail = ({ service }: Props) => {
 
           {/* Faqs  */}
           <div id="faq">
-            <h2 className="text-xl font-bold text-white mb-4">Faqs</h2>
+            <h2 className="text-xl font-bold mb-4">Faqs</h2>
             <div className="space-y-4" data-aos="fade-up">
               {service.faqs?.map(
                 (faq: { q: string; a: string }, idx: number) => (
@@ -194,12 +194,12 @@ const ServiceDetail = ({ service }: Props) => {
           </div>
 
           {/* CTA */}
-          <footer className="mt-12 pt-8 border-t border-gray-900 flex items-center justify-between gap-4 flex-wrap">
+          <footer className="mt-12 pt-8 border-t border-gray-100 flex items-center justify-between gap-4 flex-wrap">
             <div />
 
             <Link
               href="/services"
-              className="px-4 py-2 bg-gray-900/60 hover:bg-gray-800 border border-gray-800 text-xs font-bold text-gray-300 rounded-xl transition-all"
+              className="px-4 py-2 bg-blue-500 hover:bg-blue-600 text-xs font-bold text-white transition-all"
             >
               &larr; Back to Services
             </Link>

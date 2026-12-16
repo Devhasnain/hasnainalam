@@ -36,16 +36,13 @@ export default function Contact() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
         {/* Contact Details Column */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="flex items-center space-x-3">
             <span className="text-blue-500 font-semibold tracking-widest text-xs uppercase">
               Contact &amp; Core
             </span>
-            <div className="w-8 h-px bg-blue-500" />
-          </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold">
             Hire a MERN Stack &amp; Next.js Developer
           </h2>
-          <p className="text-gray-300 leading-relaxed font-light">
+          <p className="text-gray-500 leading-relaxed">
             Have a <b>startup idea</b>, <b>SaaS product</b>, <b>mobile app</b>, or <b>desktop
             application</b>{" "}you&apos;d like to build? I work with businesses
             worldwide as a <b>MERN Stack</b>, <b>Next.js</b>, <b>React Native</b>, and <b>Electron.js
@@ -55,7 +52,7 @@ export default function Contact() {
 
           <div className="space-y-4 pt-4">
             <div className="flex items-start space-x-4">
-              <div className="p-3 bg-gray-950 border border-gray-900 rounded-xl text-blue-400">
+              <div className="p-3 bg-gray-100 text-blue-500">
                 <svg
                   className="w-5 h-5"
                   fill="none"
@@ -72,37 +69,20 @@ export default function Contact() {
                 </svg>
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-gray-300">
+                <h4 className="text-sm font-semibold text-gray-500">
                   Direct Email Channels
                 </h4>
                 <Link
-                  href="mailto:hasnainalam1166@gmail.com"
-                  className="text-sm text-gray-300 hover:text-blue-400 transition-colors font-mono"
+                  href="mailto:mail@hasnainalam.com"
+                  className="text-sm text-gray-500 hover:text-blue-500 transition-colors font-mono"
                 >
-                  hasnainalam1166@gmail.com
+                  mail@hasnainalam.com
                 </Link>
               </div>
             </div>
-            <div className="flex items-start space-x-4 group">
-                  <div className="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center text-blue-400 shrink-0 font-mono text-sm">
-                    <PhoneCall size={16} />
-                  </div>
-                  <div>
-                    <h3 className="text-xs font-bold uppercase tracking-wider text-gray-300">
-                      Whatsapp
-                    </h3>
-                    <Link
-                      href={`https://wa.me/message/FP45AINE2EQCB1`}
-                      className="text-sm text-gray-200 hover:text-blue-400 transition-colors font-mono"
-                      target="_blank"
-                    >
-                      Send a message
-                    </Link>
-                  </div>
-                </div>
-
+           
             <div className="flex items-start space-x-4">
-              <div className="p-3 bg-gray-950 border border-gray-900 rounded-xl text-cyan-400">
+              <div className="p-3 bg-gray-100 text-blue-500">
                 <svg
                   className="w-5 h-5"
                   fill="none"
@@ -125,10 +105,10 @@ export default function Contact() {
                 </svg>
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-gray-300">
+                <h4 className="text-sm font-semibold text-gray-500">
                   Geographical Scope
                 </h4>
-                <p className="text-sm text-gray-300">
+                <p className="text-sm text-gray-500">
                   Karachi, Sindh, Pakistan (Open to Global Remote / Relocation)
                 </p>
               </div>
@@ -137,7 +117,7 @@ export default function Contact() {
         </div>
 
         {/* Dynamic Interactive Email Form Grid */}
-        <div className="lg:col-span-7 bg-gray-950/60 border border-gray-900 p-8 rounded-3xl relative">
+        <div className="lg:col-span-7 bg-gray-100 p-8 relative">
           {formSubmitted ? (
             <div className="absolute inset-0 bg-[#080b13]/95 z-20 rounded-3xl flex flex-col items-center justify-center text-center p-6 transition-opacity">
               <div className="w-16 h-16 bg-blue-500/15 text-blue-400 rounded-full flex items-center justify-center text-2xl mb-4">
@@ -167,13 +147,14 @@ export default function Contact() {
                   id="name"
                   autoComplete="name"
                   aria-label="Name"
+                  placeholder="Name"
                   aria-labelledby="name"
                   required
                   value={contactForm.name}
                   onChange={(e) =>
                     setContactForm({ ...contactForm, name: e.target.value })
                   }
-                  className="w-full bg-gray-900/60 border border-gray-900 focus:border-blue-500 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors"
+                  className="w-full bg-gray-200 border border-gray-200 focus:border-blue-500 px-4 py-3.5 text-sm text-gray-500 focus:outline-none transition-colors"
                 />
               </div>
               <div>
@@ -189,12 +170,14 @@ export default function Contact() {
                   autoComplete="email"
                   aria-label="Email"
                   aria-labelledby="email"
+                  placeholder="Email"
                   required
                   value={contactForm.email}
                   onChange={(e) =>
                     setContactForm({ ...contactForm, email: e.target.value })
                   }
-                  className="w-full bg-gray-900/60 border border-gray-900 focus:border-blue-500 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors"
+                  className="w-full bg-gray-200 border border-gray-200 focus:border-blue-500 px-4 py-3.5 text-sm text-gray-500 focus:outline-none transition-colors"
+
                 />
               </div>
             </div>
@@ -203,20 +186,21 @@ export default function Contact() {
                 htmlFor="subject"
                 className="block text-xs font-semibold text-gray-400 uppercase tracking-widest mb-2"
               >
-                Subject Context
+                Subject
               </label>
               <input
                 id="subject"
                 type="text"
                 autoComplete="organization"
                 aria-label="Subject"
+                placeholder="Subject"
                 aria-labelledby="subject"
                 required
                 value={contactForm.subject}
                 onChange={(e) =>
                   setContactForm({ ...contactForm, subject: e.target.value })
                 }
-                className="w-full bg-gray-900/60 border border-gray-900 focus:border-blue-500 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors"
+                  className="w-full bg-gray-200 border border-gray-200 focus:border-blue-500 px-4 py-3.5 text-sm text-gray-500 focus:outline-none transition-colors"
               />
             </div>
             <div>
@@ -224,25 +208,26 @@ export default function Contact() {
                 htmlFor="message"
                 className="block text-xs font-semibold text-gray-400 uppercase tracking-widest mb-2"
               >
-                Message Payload
+                Message
               </label>
               <textarea
                 id="message"
                 rows={4}
                 aria-label="Message"
                 aria-labelledby="Message"
+                placeholder="Message"
                 required
                 value={contactForm.message}
                 onChange={(e) =>
                   setContactForm({ ...contactForm, message: e.target.value })
                 }
-                className="w-full bg-gray-900/60 border border-gray-900 focus:border-blue-500 rounded-xl px-4 py-3.5 text-sm text-white focus:outline-none transition-colors resize-none"
+                  className="w-full bg-gray-200 border border-gray-200 focus:border-blue-500 px-4 py-3.5 text-sm text-gray-500 focus:outline-none transition-colors"
               />
             </div>
             <button
               disabled={isLoading}
               type="submit"
-              className="w-full py-4 bg-linear-to-r from-blue-600 to-cyan-500 text-white font-bold rounded-xl shadow-lg hover:shadow-blue-500/25 transition-all text-sm uppercase tracking-wider"
+              className="w-full py-4 bg-blue-500 text-white font-semibold hover:bg-blue-600 transition-all text-sm uppercase tracking-wider"
             >
               {isLoading ? "Sending..." : "Send Message"}
             </button>

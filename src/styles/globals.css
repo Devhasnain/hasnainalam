@@ -1,8 +1,18 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+.imageBackShape::after{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: -16px;
+    right: -16px;
+    z-index: -1;
+}
+
 @layer {
-    b {
-        @apply font-medium text-white
+    .imageBackShape::after{
+        @apply border border-gray-200 bg-gray-100
     }
 }
