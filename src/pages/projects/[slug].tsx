@@ -153,7 +153,7 @@ const ProjectDetail = ({ project }: Props) => {
           </div>
 
           <div
-            className="prose prose-invert max-w-none pt-6 text-gray-500 font-light leading-relaxed space-y-6 
+            className="prose prose-invert max-w-none pt-6 text-gray-500 leading-relaxed space-y-6 
               prose-headings:text-gray-600 prose-headings:font-bold prose-headings:tracking-tight
               prose-h2:text-2xl prose-h2:pt-4 prose-h3:text-xl prose-h3:text-gray-600
               prose-p:text-sm sm:prose-p:text-base prose-p:leading-relaxed
